@@ -817,3 +817,87 @@ section#objetos > h2 {
 section#objetos article {
     animation: pulse-red 6s ease-in-out infinite;
 }
+
+section#teorias {
+    animation: fade-up .65s ease both;
+    animation-delay: .04s;
+}
+section#teorias > h2 {
+    position: relative;
+    z-index: 1;
+}
+section#teorias article {
+    animation: pulse-red 6s ease-in-out infinite;
+}
+
+section#curiosidades {
+    animation: fade-up .65s ease both;
+    animation-delay: .04s;
+}
+section#curiosidades > h2 {
+    position: relative;
+    z-index: 1;
+}
+section#curiosidades article {
+    animation: pulse-red 6s ease-in-out infinite;
+}
+
+section#frases {
+    animation: fade-up .65s ease both;
+    animation-delay: .04s;
+}
+section#frases > h2 {
+    position: relative;
+    z-index: 1;
+}
+section#frases article {
+    animation: pulse-red 6s ease-in-out infinite;
+}
+
+section#galeria {
+    animation: fade-up .65s ease both;
+    animation-delay: .04s;
+}
+section#galeria > h2 {
+    position: relative;
+    z-index: 1;
+}
+section#galeria article {
+    animation: pulse-red 6s ease-in-out infinite;
+}
+
+section#quiz {
+    animation: fade-up .65s ease both;
+    animation-delay: .04s;
+}
+section#quiz > h2 {
+    position: relative;
+    z-index: 1;
+}
+section#quiz article {
+    animation: pulse-red 6s ease-in-out infinite;
+}
+
+section#faq {
+    animation: fade-up .65s ease both;
+    animation-delay: .04s;
+}
+section#faq > h2 {
+    position: relative;
+    z-index: 1;
+}
+section#faq article {
+    animation: pulse-red 6s ease-in-out infinite;
+}
+
+section#contato {
+    animation: fade-up .65s ease both;
+    animation-delay: .04s;
+}
+section#contato > h2 {
+    position: relative;
+    z-index: 1;
+}
+section#contato article {
+    animation: pulse-red 6s ease-in-out infinite;
+}
