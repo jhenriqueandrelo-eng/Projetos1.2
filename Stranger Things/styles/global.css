@@ -733,3 +733,87 @@ section#episodios > h2 {
 section#episodios article {
     animation: pulse-red 6s ease-in-out infinite;
 }
+
+section#criaturas {
+    animation: fade-up .65s ease both;
+    animation-delay: .04s;
+}
+section#criaturas > h2 {
+    position: relative;
+    z-index: 1;
+}
+section#criaturas article {
+    animation: pulse-red 6s ease-in-out infinite;
+}
+
+section#laboratorio {
+    animation: fade-up .65s ease both;
+    animation-delay: .04s;
+}
+section#laboratorio > h2 {
+    position: relative;
+    z-index: 1;
+}
+section#laboratorio article {
+    animation: pulse-red 6s ease-in-out infinite;
+}
+
+section#mundo-invertido {
+    animation: fade-up .65s ease both;
+    animation-delay: .04s;
+}
+section#mundo-invertido > h2 {
+    position: relative;
+    z-index: 1;
+}
+section#mundo-invertido article {
+    animation: pulse-red 6s ease-in-ouit infinite;
+}
+
+section#hawkins {
+    animation: fade-up .65s ease both;
+    animation-delay: .04s;
+}
+section#hawkins > h2 {
+    position: relative;
+    z-index: 1;
+}
+section#hawkins article {
+    animation: pulse-red 6s ease-in-out infinite;
+}
+
+section#linha-do-tempo {
+    animation: fade-up .65s ease both;
+    animation-delay: .04s;
+}
+section#linha-do-tempo > h2 {
+    position: relative;
+    z-index: 1;
+}
+section#linha-do-tempo article {
+    animation: pulse-red 6s ease-in-out infinite;
+}
+
+section#trilha-sonora {
+    animation: fade-up .65s ease both;
+    animation-delay: .04s;
+}
+section#trilha-sonora > h2 {
+    position: relative;
+    z-index: 1;
+}
+section#trilha-sonora article {
+    animation: pulse-red 6s ease-in-out infinite;
+}
+
+section#objetos {
+    animation: fade-up .65s ease both;
+    animation-delay: .04s;
+}
+section#objetos > h2 {
+    position: relative;
+    z-index: 1;
+}
+section#objetos article {
+    animation: pulse-red 6s ease-in-out infinite;
+}
